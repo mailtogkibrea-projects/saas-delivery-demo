@@ -1,0 +1,13 @@
+{
+  "name": "saas-delivery-demo",
+  "version": "1.0.0",
+  "description": "Minimal SaaS API demonstrating reproducible DevOps delivery",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
